@@ -5,7 +5,7 @@ import { useAuth } from '../auth'; import { Avatar } from '../AvatarComponent';
 import { Keys, useI18n } from '../i18n'; import { RequestPhotos } from '../RequestPhotos'; import { AffChips } from '../AffChips';
 
 const Stars = ({ n }: { n: number }) => <span title={`${n.toFixed(1)}/5`} dir="ltr">{'★'.repeat(Math.round(n))}{'☆'.repeat(5 - Math.round(n))}</span>;
-export const ICONS: Record<string, string> = {};   // categories are shown as text only
+export const ICONS: Record<string, string> = {};
 const INTENTS: [string, string, string][] = [['technician', 'provider.intent.technician', 'provider.intentDesc.technician'], ['engineer', 'provider.intent.engineer', 'provider.intentDesc.engineer'], ['company', 'provider.intent.company', 'provider.intentDesc.company']];
 const STEPS: [Keys, Keys][] = [['step.1.t', 'step.1.d'], ['step.2.t', 'step.2.d'], ['step.3.t', 'step.3.d'], ['step.4.t', 'step.4.d']];
 
@@ -29,7 +29,7 @@ export function TechCard({ tech }: { tech: any }) {
   </div>;
 }
 
-/** One request, as the customer sees it: id, category, status, progress bar, and the actions that apply. */
+
 export function RequestCard({ r, onChange }: { r: any; onChange: () => void }) {
   const { t, tc, ts, date } = useI18n(); const [rv, setRv] = useState<{ rating: number; comment: string } | null>(null);
   const role = r.providerRole || 'technician'; const target = r.provider || r.technician;

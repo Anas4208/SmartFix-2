@@ -1,6 +1,6 @@
-// English dictionary. The Arabic file must define exactly the same keys (checked by the compiler and by a test).
+
 export const en = {
-  // ---- navigation / shell ----
+
   'nav.home': 'Home', 'nav.technicians': 'Technicians', 'nav.newRequest': 'New request', 'nav.myRequests': 'My requests',
   'nav.myJobs': 'My jobs', 'nav.dashboard': 'Dashboard', 'nav.menu': 'Toggle menu', 'nav.profileMenu': 'Open profile menu', 'nav.language': 'Language',
   'menu.profile': 'My profile', 'menu.guide': 'Quick guide', 'menu.logout': 'Logout',
@@ -11,13 +11,13 @@ export const en = {
   'role.admin.blurb': 'Manage users, services and platform statistics.',
   'common.continue': 'Continue',
 
-  // ---- first screen ----
+
   'landing.eyebrow': 'SmartFix · Home maintenance made easy',
   'landing.hi': 'Hi there!',
   'landing.sub': "Tell us how you'd like to use SmartFix and we'll take you to the right place.",
   'landing.alt': 'The SmartFix family: technicians, customers, engineers, companies and admins together',
 
-  // ---- lobby (first screen: photo -> reception -> tablet) ----
+
   'lobby.alt': 'The SmartFix innovation centre lobby with the administration, company, technicians and engineering teams at work',
   'lobby.enter': 'Enter',
   'lobby.greet': 'Welcome to SmartFix! How would you like to join us?',
@@ -25,7 +25,7 @@ export const en = {
   'lobby.swipe': 'Swipe to see the roles', 'lobby.choose': 'Choose', 'lobby.prev': 'Previous role', 'lobby.next': 'Next role',
   'lobby.pickRole': 'Pick a role',
   'lobby.admin': 'Admin sign in',
-  // ---- login / register ----
+
   'auth.changeRole': 'Change role', 'auth.login': 'Login', 'auth.loginSub': 'Enter your details to access your {role} account.',
   'auth.email': 'Email', 'auth.password': 'Password', 'auth.emailPh': 'you@example.com', 'auth.passwordPh': 'Your password',
   'auth.show': 'Show', 'auth.hide': 'Hide', 'auth.showPw': 'Show password', 'auth.hidePw': 'Hide password',
@@ -38,11 +38,11 @@ export const en = {
   'reg.about': 'About you', 'reg.aboutPh': 'Tell customers about your work', 'reg.submit': 'Create account',
   'reg.creating': 'Creating account…', 'reg.have': 'Already have an account?',
 
-  // ---- profile ----
+
   'profile.title': 'Personal details', 'profile.save': 'Save changes', 'profile.saving': 'Saving…', 'profile.saved': 'Profile saved ',
   'profile.reviews': '{n} reviews', 'profile.new': 'New',
 
-  // ---- customer ----
+
   'home.welcome': 'Welcome back, {name}', 'home.title1': 'Home repairs,', 'home.title2': 'made simple.',
   'home.lead': 'Find trusted technicians, book in minutes, and track every repair from request to completion.',
   'home.start': 'Start a repair', 'home.browse': 'Browse technicians', 'home.services': 'Our services', 'home.how': 'How it works',
@@ -58,23 +58,23 @@ export const en = {
   'new.emergency': 'Emergency', 'new.book': 'Book appointment',
   'my.title': 'My requests', 'my.cancel': 'Cancel', 'my.rate': 'Rate technician', 'my.comment': 'Comment', 'my.submit': 'Submit', 'my.none': 'No requests yet.',
 
-  // ---- technician ----
+
   'jobs.title': 'My jobs', 'jobs.urgent': 'URGENT', 'jobs.none': 'No jobs yet.',
   'act.accept': 'Accept', 'act.reject': 'Reject', 'act.start': 'Start job', 'act.complete': 'Mark completed',
 
-  // ---- admin ----
+
   'admin.categories': 'Categories', 'admin.newCat': 'New category', 'admin.add': 'Add', 'admin.users': 'Users', 'admin.bookings': 'Bookings',
   'admin.name': 'Name', 'admin.email': 'Email', 'admin.role': 'Role', 'admin.customer': 'Customer', 'admin.technician': 'Technician',
   'admin.category': 'Category', 'admin.when': 'When', 'admin.status': 'Status', 'admin.deactivate': 'Deactivate', 'admin.activate': 'Activate',
   'stat.customers': 'Customers', 'stat.technicians': 'Technicians', 'stat.requests': 'Requests', 'stat.completed': 'Completed', 'stat.pending': 'Pending',
 
-  // ---- statuses & categories ----
+
   'status.pending': 'Pending', 'status.accepted': 'Accepted', 'status.in_progress': 'In progress', 'status.completed': 'Completed',
   'status.rejected': 'Rejected', 'status.cancelled': 'Cancelled',
   'cat.Plumbing': 'Plumbing', 'cat.Electrical Repairs': 'Electrical Repairs', 'cat.Air Conditioning and Maintenance': 'Air Conditioning and Maintenance',
   'cat.Carpentry': 'Carpentry', 'cat.Painting': 'Painting', 'cat.General Home Maintenance': 'General Home Maintenance',
 
-  // ---- errors ----
+
   'err.network': 'Could not reach the server. Check your connection and try again.', 'err.forbidden': "You don't have permission to do that.",
   'err.unauthorized': 'Your session has ended. Please log in again.', 'err.emailTaken': 'This email is already registered.',
   'err.badLogin': 'Invalid email or password.', 'err.deactivated': 'This account has been deactivated.',
@@ -86,7 +86,7 @@ export const en = {
   'err.request': 'Request failed',
 
 
-  // ---- new request page ----
+
   'nr.eyebrow': 'Book in 3 easy steps', 'nr.sub': "Tell us what's wrong, add photos if you like, and choose the service you need.",
   'nr.step1': 'What needs fixing?', 'nr.step1.sub': 'Describe the problem and add photos',
   'nr.step2': 'Choose a service & technician', 'nr.step2.sub': 'We only show technicians who handle it',
@@ -109,7 +109,7 @@ export const en = {
   'err.tooLarge': 'The photos are too large. Try fewer or smaller photos.',
 
 
-  // ---- engineers & companies ----
+
   'role.engineer': 'Engineer', 'role.company': 'Company',
   'role.engineer.blurb': 'Lead a team of technicians and supervise the work.',
   'role.company.blurb': 'Manage your engineers and your whole team.',
@@ -146,7 +146,7 @@ export const en = {
 
 
 
-  // ---- department discovery, bookings, workspace and appearance ----
+
   'nav.primary': 'Primary navigation', 'nav.providers': 'Find help', 'nav.inbox': 'Inbox', 'nav.workHistory': 'Work history', 'nav.applications': 'Applications & offers',
   'theme.dark': 'Dark mode', 'theme.light': 'Light mode', 'theme.switch.dark': 'Switch to dark mode', 'theme.switch.light': 'Switch to light mode',
   'common.loading': 'Loading…',

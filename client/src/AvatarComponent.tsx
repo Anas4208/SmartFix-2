@@ -1,4 +1,4 @@
-// Initials avatar: a soft green circle (small) or rounded square (large cards).
+
 const initials = (name?: string) => {
   const parts = (name || '').trim().split(/\s+/).filter(Boolean);
   if (!parts.length) return '?';

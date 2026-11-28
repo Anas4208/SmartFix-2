@@ -1,7 +1,7 @@
 import type { en } from './en';
-// Arabic dictionary — must contain every key of the English one.
+
 export const ar: Record<keyof typeof en, string> = {
-  // ---- navigation / shell ----
+
   'nav.home': 'الرئيسية', 'nav.technicians': 'الفنيون', 'nav.newRequest': 'طلب جديد', 'nav.myRequests': 'طلباتي',
   'nav.myJobs': 'مهامي', 'nav.dashboard': 'لوحة التحكم', 'nav.menu': 'تبديل القائمة', 'nav.profileMenu': 'فتح قائمة الملف الشخصي', 'nav.language': 'اللغة',
   'menu.profile': 'ملفي الشخصي', 'menu.guide': 'الدليل السريع', 'menu.logout': 'تسجيل الخروج',
@@ -12,13 +12,13 @@ export const ar: Record<keyof typeof en, string> = {
   'role.admin.blurb': 'أدر المستخدمين والخدمات وإحصاءات المنصة.',
   'common.continue': 'متابعة',
 
-  // ---- first screen ----
+
   'landing.eyebrow': 'SmartFix · صيانة المنزل بكل سهولة',
   'landing.hi': 'أهلاً بك!',
   'landing.sub': 'أخبرنا كيف تريد استخدام SmartFix وسنأخذك إلى المكان المناسب.',
   'landing.alt': 'عائلة SmartFix: الفنيون والعملاء والمهندسون والشركات والمسؤولون معاً',
 
-  // ---- lobby (first screen: photo -> reception -> tablet) ----
+
   'lobby.alt': 'ردهة مركز SmartFix للابتكار مع فرق الإدارة والشركات والفنيين والمهندسين أثناء العمل',
   'lobby.enter': 'ادخل',
   'lobby.greet': 'أهلاً بك في SmartFix! كيف تحب أن تنضم إلينا؟',
@@ -26,7 +26,7 @@ export const ar: Record<keyof typeof en, string> = {
   'lobby.swipe': 'اسحب لتشاهد الأدوار', 'lobby.choose': 'اختر', 'lobby.prev': 'الدور السابق', 'lobby.next': 'الدور التالي',
   'lobby.pickRole': 'اختر دوراً',
   'lobby.admin': 'دخول المسؤول',
-  // ---- login / register ----
+
   'auth.changeRole': 'تغيير الدور', 'auth.login': 'تسجيل الدخول', 'auth.loginSub': 'أدخل بياناتك للدخول إلى حساب {role} الخاص بك.',
   'auth.email': 'البريد الإلكتروني', 'auth.password': 'كلمة المرور', 'auth.emailPh': 'you@example.com', 'auth.passwordPh': 'كلمة المرور الخاصة بك',
   'auth.show': 'إظهار', 'auth.hide': 'إخفاء', 'auth.showPw': 'إظهار كلمة المرور', 'auth.hidePw': 'إخفاء كلمة المرور',
@@ -39,11 +39,11 @@ export const ar: Record<keyof typeof en, string> = {
   'reg.about': 'نبذة عنك', 'reg.aboutPh': 'عرّف العملاء بعملك', 'reg.submit': 'إنشاء الحساب',
   'reg.creating': 'جارٍ إنشاء الحساب…', 'reg.have': 'لديك حساب بالفعل؟',
 
-  // ---- profile ----
+
   'profile.title': 'البيانات الشخصية', 'profile.save': 'حفظ التغييرات', 'profile.saving': 'جارٍ الحفظ…', 'profile.saved': 'تم حفظ الملف الشخصي ',
   'profile.reviews': '{n} تقييم', 'profile.new': 'جديد',
 
-  // ---- customer ----
+
   'home.welcome': 'مرحباً بعودتك، {name}', 'home.title1': 'إصلاحات المنزل', 'home.title2': 'أصبحت بسيطة.',
   'home.lead': 'اعثر على فنيين موثوقين، واحجز خلال دقائق، وتابع كل إصلاح من الطلب حتى الإنجاز.',
   'home.start': 'ابدأ الإصلاح', 'home.browse': 'تصفّح الفنيين', 'home.services': 'خدماتنا', 'home.how': 'كيف يعمل',
@@ -59,23 +59,23 @@ export const ar: Record<keyof typeof en, string> = {
   'new.emergency': 'طوارئ', 'new.book': 'احجز الموعد',
   'my.title': 'طلباتي', 'my.cancel': 'إلغاء', 'my.rate': 'قيّم الفني', 'my.comment': 'تعليق', 'my.submit': 'إرسال', 'my.none': 'لا توجد طلبات بعد.',
 
-  // ---- technician ----
+
   'jobs.title': 'مهامي', 'jobs.urgent': 'عاجل', 'jobs.none': 'لا توجد مهام بعد.',
   'act.accept': 'قبول', 'act.reject': 'رفض', 'act.start': 'بدء العمل', 'act.complete': 'تم الإنجاز',
 
-  // ---- admin ----
+
   'admin.categories': 'الفئات', 'admin.newCat': 'فئة جديدة', 'admin.add': 'إضافة', 'admin.users': 'المستخدمون', 'admin.bookings': 'الحجوزات',
   'admin.name': 'الاسم', 'admin.email': 'البريد', 'admin.role': 'الدور', 'admin.customer': 'العميل', 'admin.technician': 'الفني',
   'admin.category': 'الفئة', 'admin.when': 'الموعد', 'admin.status': 'الحالة', 'admin.deactivate': 'تعطيل', 'admin.activate': 'تفعيل',
   'stat.customers': 'العملاء', 'stat.technicians': 'الفنيون', 'stat.requests': 'الطلبات', 'stat.completed': 'المكتملة', 'stat.pending': 'قيد الانتظار',
 
-  // ---- statuses & categories ----
+
   'status.pending': 'قيد الانتظار', 'status.accepted': 'تم القبول', 'status.in_progress': 'قيد التنفيذ', 'status.completed': 'مكتمل',
   'status.rejected': 'مرفوض', 'status.cancelled': 'ملغى',
   'cat.Plumbing': 'السباكة', 'cat.Electrical Repairs': 'إصلاحات الكهرباء', 'cat.Air Conditioning and Maintenance': 'التكييف والصيانة',
   'cat.Carpentry': 'النجارة', 'cat.Painting': 'الدهان', 'cat.General Home Maintenance': 'صيانة المنزل العامة',
 
-  // ---- errors ----
+
   'err.network': 'تعذّر الاتصال بالخادم. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.', 'err.forbidden': 'ليس لديك صلاحية لتنفيذ هذا الإجراء.',
   'err.unauthorized': 'انتهت جلستك. يرجى تسجيل الدخول مرة أخرى.', 'err.emailTaken': 'هذا البريد الإلكتروني مسجّل بالفعل.',
   'err.badLogin': 'البريد الإلكتروني أو كلمة المرور غير صحيحة.', 'err.deactivated': 'تم تعطيل هذا الحساب.',
@@ -87,7 +87,7 @@ export const ar: Record<keyof typeof en, string> = {
   'err.request': 'فشل الطلب',
 
 
-  // ---- new request page ----
+
   'nr.eyebrow': 'احجز في 3 خطوات سهلة', 'nr.sub': 'أخبرنا بما يحدث، وأضف صوراً إن أردت، واختر الخدمة التي تحتاجها.',
   'nr.step1': 'ما الذي يحتاج إصلاحاً؟', 'nr.step1.sub': 'صف المشكلة وأضف صوراً',
   'nr.step2': 'اختر الخدمة والفني', 'nr.step2.sub': 'نعرض فقط الفنيين المختصين بها',
@@ -110,7 +110,7 @@ export const ar: Record<keyof typeof en, string> = {
   'err.tooLarge': 'الصور كبيرة جداً. جرّب عدداً أقل أو صوراً أصغر.',
 
 
-  // ---- engineers & companies ----
+
   'role.engineer': 'مهندس', 'role.company': 'شركة',
   'role.engineer.blurb': 'قُد فريقاً من الفنيين وأشرف على العمل.',
   'role.company.blurb': 'أدر مهندسيك وفريقك بالكامل.',
@@ -147,7 +147,7 @@ export const ar: Record<keyof typeof en, string> = {
 
 
 
-  // ---- department discovery, bookings, workspace and appearance ----
+
   'nav.primary': 'التنقل الرئيسي', 'nav.providers': 'ابحث عن خدمة', 'nav.inbox': 'الوارد', 'nav.workHistory': 'سجل الأعمال', 'nav.applications': 'الطلبات والعروض',
   'theme.dark': 'الوضع الداكن', 'theme.light': 'الوضع الفاتح', 'theme.switch.dark': 'التبديل إلى الوضع الداكن', 'theme.switch.light': 'التبديل إلى الوضع الفاتح',
   'common.loading': 'جارٍ التحميل…',

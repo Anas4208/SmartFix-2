@@ -24,7 +24,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const updateUser = (patch: Partial<Session>) => setUser(u => {
     if (!u) return u; const n = { ...u, ...patch }; localStorage.setItem('user', JSON.stringify(n)); return n;
   });
-  // Sessions saved before profile photos existed have no gender: fetch it once so the photo shows up.
+
   useEffect(() => {
     if (user && user.role !== 'admin' && !user.gender && localStorage.getItem('token'))
       api('/me').then(m => m?.gender && updateUser({ gender: m.gender, name: m.name })).catch(() => {});

@@ -7,7 +7,7 @@ import { Keys, useI18n } from '../i18n';
 type SignUpRole = 'customer' | 'technician' | 'engineer' | 'company';
 const SIGN_UP: SignUpRole[] = ['customer', 'technician', 'engineer', 'company'];
 
-/** Sign-up. The role comes from the first screen via ?role=… - we never ask for it again. Admins can't sign up. */
+
 export function Register() {
   const [qs] = useSearchParams(); const role = qs.get('role') as SignUpRole | null;
   if (!role || !SIGN_UP.includes(role)) return <Navigate to="/" replace />;
@@ -18,7 +18,7 @@ function RegisterForm({ role }: { role: SignUpRole }) {
   const { register } = useAuth(); const { t, tc, err: tr } = useI18n(); const nav = useNavigate();
   const [cats, setCats] = useState<any[]>([]); const [err, setErr] = useState(''); const [busy, setBusy] = useState(false);
   const [f, setF] = useState({ name: '', email: '', password: '', gender: '', phone: '', address: '', category: '', experienceYears: '', bio: '' });
-  const pro = role === 'technician' || role === 'engineer', company = role === 'company';   // technicians & engineers have a specialty and experience
+  const pro = role === 'technician' || role === 'engineer', company = role === 'company';
   useEffect(() => { if (pro) api('/categories').then(setCats).catch(() => {}); }, [pro]);
   const set = (k: string) => (e: any) => setF({ ...f, [k]: e.target.value });
   const label = t(`role.${role}` as Keys);

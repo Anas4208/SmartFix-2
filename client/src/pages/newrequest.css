@@ -1,4 +1,4 @@
-/* New request page: three numbered steps and a live summary card. */
+
 .nr-page{display:block}
 .nr-hero{display:block;padding:clamp(22px,4vw,36px);margin-bottom:20px;border-radius:10px;background:var(--green);color:#fff}
 .nr-hero .eyebrow{color:var(--green-mu)}

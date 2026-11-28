@@ -6,7 +6,7 @@ import { Keys, useI18n } from '../i18n';
 export const ROLES: Record<Role, true> = { customer: true, technician: true, engineer: true, company: true, admin: true };
 export const homeFor = (r: Role) => (r === 'admin' ? '/admin' : r === 'technician' ? '/tech' : r === 'engineer' || r === 'company' ? '/team' : '/');
 
-/** Renders "SmartFix" with the orange "Fix" wherever it appears inside a translated sentence. */
+
 export const Brand = ({ text }: { text: string }) =>
   <>{text.split('SmartFix').map((part, i, a) => <span key={i}>{part}{i < a.length - 1 && <>Smart<b>Fix</b></>}</span>)}</>;
 
@@ -24,7 +24,7 @@ export function PasswordField({ id, value, onChange, placeholder, autoComplete, 
   );
 }
 
-/** Step 2 — email + password for the chosen role. */
+
 export function Login() {
   const { role } = useParams();
   if (!role || !(role in ROLES)) return <Navigate to="/" replace />;

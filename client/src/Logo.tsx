@@ -1,4 +1,4 @@
-// SmartFix mark: a wrench on a deep-green tile.
+
 export function Logo({ size = 36 }: { size?: number }) {
   return (
     <span className="lg" style={{ width: size, height: size }} role="img" aria-label="SmartFix">

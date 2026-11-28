@@ -4,7 +4,7 @@ import { Keys, useI18n } from '../i18n';
 
 const JOIN_ROLES: Role[] = ['customer', 'technician', 'engineer', 'company'];
 
-/** First screen for visitors: what SmartFix is, and the four ways to join. Admins get a small sign-in link. */
+
 export function Lobby() {
   const { t } = useI18n();
   return (<div className="landing-page">

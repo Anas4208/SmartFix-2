@@ -31,7 +31,7 @@ export function NewRequest() {
 
   const pickCategory = (name: string) => { if (name !== catRef.current) { setCategory(name); setTechnician(''); } };
 
-  // ---- photos ----
+
   const addFiles = async (files: FileList | File[]) => {
     const imgs = [...files].filter(f => f.type.startsWith('image/'));
     if (!imgs.length) { setPhotoErr(t('nr.photos.bad')); return; }
@@ -46,7 +46,7 @@ export function NewRequest() {
   const removePhoto = (i: number) => { setPhotos(photos.filter((_, n) => n !== i)); setPhotoErr(''); };
   const onDrop = (e: DragEvent) => { e.preventDefault(); setOver(false); if (e.dataTransfer.files.length) addFiles(e.dataTransfer.files); };
 
-  // ---- completeness ----
+
   const descOk = desc.trim().length >= MIN_DESC, svcOk = !!category, techOk = !!technician, timeOk = !!when && new Date(when).getTime() > Date.now();
   const done = [descOk, svcOk, techOk, timeOk]; const doneCount = done.filter(Boolean).length; const ready = doneCount === 4 && !busy;
   const tech = techs.find(x => x._id === technician);
@@ -61,7 +61,7 @@ export function NewRequest() {
 
   return (
     <form className="nr-page" onSubmit={submit} noValidate>
-      {/* ---------- hero ---------- */}
+
       <section className="nr-hero">
         <div className="nr-hero-copy">
           <span className="eyebrow">{t('nr.eyebrow')}</span>
@@ -76,7 +76,7 @@ export function NewRequest() {
 
       <div className="nr-grid">
         <div className="nr-main">
-          {/* ---------- 1. describe + photos ---------- */}
+
           <section className="nr-card">
             <header className="nr-card-head"><Num n={1} ok={descOk} /><div><h2>{t('nr.step1')}</h2><p>{t('nr.step1.sub')}</p></div></header>
             <div className="nr-split">
@@ -88,7 +88,7 @@ export function NewRequest() {
                 <div className={`nr-drop ${over ? 'over' : ''} ${photos.length ? 'compact' : ''}`} role="button" tabIndex={0}
                   onClick={() => fileRef.current?.click()} onKeyDown={e => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), fileRef.current?.click())}
                   onDragOver={e => { e.preventDefault(); setOver(true); }} onDragLeave={() => setOver(false)} onDrop={onDrop}>
-                  
+
                   <b>{photos.length ? t('nr.photos.more') : t('nr.photos.title')}</b>
                   <small>{t('nr.photos.hint', { n: MAX_PHOTOS })}</small>
                   <input ref={fileRef} type="file" accept="image/*" multiple hidden onChange={e => { if (e.target.files) addFiles(e.target.files); e.target.value = ''; }} />
@@ -102,7 +102,7 @@ export function NewRequest() {
             </div>
           </section>
 
-          {/* ---------- 2. service + technician ---------- */}
+
           <section className="nr-card">
             <header className="nr-card-head"><Num n={2} ok={svcOk && techOk} /><div><h2>{t('nr.step2')}</h2><p>{t('nr.step2.sub')}</p></div></header>
             <div className="nr-cats">{cats.map(c =>
@@ -121,7 +121,7 @@ export function NewRequest() {
                   <i className="nr-tick" aria-hidden="true">✓</i></button>)}</div>}
           </section>
 
-          {/* ---------- 3. when ---------- */}
+
           <section className="nr-card">
             <header className="nr-card-head"><Num n={3} ok={timeOk} /><div><h2>{t('nr.step3')}</h2><p>{t('nr.step3.sub')}</p></div></header>
             <div className="nr-when">
@@ -140,7 +140,7 @@ export function NewRequest() {
           </section>
         </div>
 
-        {/* ---------- live ticket ---------- */}
+
         <aside className="nr-aside">
           <div className="nr-ticket">
             <div className="nr-ticket-top">
